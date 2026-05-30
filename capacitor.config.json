@@ -1,0 +1,8 @@
+{
+  "appId": "com.nissanisland.worker",
+  "appName": "Nissan Island Worker",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
